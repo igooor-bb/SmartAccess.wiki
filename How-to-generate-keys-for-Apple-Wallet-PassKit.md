@@ -32,8 +32,8 @@ To export the certificate, key, and intermediate certificate (wwdr.pem) files fo
   ```bash
   openssl pkcs12 -in certificate.p12 -out certificate.pem -clcerts -nokeys
   ```
-Replace "certificate.p12" with the name of your exported file, and `certificate.pem` with the desired name for the resulting .pem file.
-- Repeat the above steps to export the private key and the intermediate certificate (wwdr.pem). For the private key, you will need to select the key file that you generated earlier and follow the same steps to export it as a .p12 file. For the intermediate certificate, you will need to locate the "Apple Worldwide Developer Relations Certification Authority" certificate in the "Certificates" category of the Keychain Access window and export it as a `.pem` file.
+Replace `certificate.p12` with the name of your exported file, and `certificate.pem` with the desired name for the resulting `.pem` file.
+- Repeat the above steps to export the private key and the intermediate certificate (`wwdr.pem`). For the private key, you will need to select the key file that you generated earlier and follow the same steps to export it as a `.p12` file. For the intermediate certificate, you will need to locate the "Apple Worldwide Developer Relations Certification Authority" certificate in the "Certificates" category of the Keychain Access window and export it as a `.pem` file.
 
 You should now have the following three files:
 - `certificate.pem`
